@@ -1,9 +1,9 @@
 {
- "fetchedAt": "2026-12-09T04:43:15+09:00",
- "fetchedAtUTC": "2026-12-08T19:43:15+00:00",
+ "fetchedAt": "2026-12-09T13:41:09+09:00",
+ "fetchedAtUTC": "2026-12-09T04:41:09+00:00",
  "source": "국토교통부 항공정보통합관리 xNOTAM (aim.koca.go.kr)",
- "totalFetched": 1198,
- "count": 73,
+ "totalFetched": 1202,
+ "count": 71,
  "items": [
   {
    "no": "D3621/26",
@@ -4479,108 +4479,6 @@
       [
        126.485278,
        36.820576
-      ]
-     ]
-    ]
-   }
-  },
-  {
-   "no": "E5670/26",
-   "kind": "R",
-   "kindName": "임시비행제한구역",
-   "series": "E",
-   "location": "RKRR",
-   "qcode": "QRTCA",
-   "qmean": "Temporary restricted area (specify area) / Activated",
-   "category": "temp",
-   "start": "2026-12-09T02:30:00+00:00",
-   "end": "2026-12-09T03:30:00+00:00",
-   "endEst": false,
-   "schedule": "",
-   "lower": 0,
-   "upper": 70,
-   "fromTxt": "SFC",
-   "toTxt": "7000FT AMSL",
-   "text": "TEMPO RESTRICTED AREA ACT AS FLW\r\nAREA BOUNDED BY THE FOLLOWING\r\n364530N1260235E-364530N1261500E-362926N1261500E-362926N1260235E-36453\r\n0N1260235E",
-   "center": [
-    36.624444,
-    126.146528
-   ],
-   "radiusM": null,
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       126.043056,
-       36.758333
-      ],
-      [
-       126.25,
-       36.758333
-      ],
-      [
-       126.25,
-       36.490556
-      ],
-      [
-       126.043056,
-       36.490556
-      ],
-      [
-       126.043056,
-       36.758333
-      ]
-     ]
-    ]
-   }
-  },
-  {
-   "no": "E5642/26",
-   "kind": "R",
-   "kindName": "임시비행제한구역",
-   "series": "E",
-   "location": "RKRR",
-   "qcode": "QRTCA",
-   "qmean": "Temporary restricted area (specify area) / Activated",
-   "category": "temp",
-   "start": "2026-12-09T03:00:00+00:00",
-   "end": "2026-12-09T04:00:00+00:00",
-   "endEst": false,
-   "schedule": "",
-   "lower": 0,
-   "upper": 50,
-   "fromTxt": "SFC",
-   "toTxt": "5000FT AMSL",
-   "text": "TEMPO RESTRICTED AREA ACT AS FLW\r\nAREA BOUNDED BY THE FOLLOWING\r\n351812N1260640E-345810N1260640E-345810N1254217E-351812N1254217E-35181\r\n2N1260640E",
-   "center": [
-    35.136389,
-    125.907917
-   ],
-   "radiusM": null,
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       126.111111,
-       35.303333
-      ],
-      [
-       126.111111,
-       34.969444
-      ],
-      [
-       125.704722,
-       34.969444
-      ],
-      [
-       125.704722,
-       35.303333
-      ],
-      [
-       126.111111,
-       35.303333
       ]
      ]
     ]
@@ -9098,7 +8996,7 @@
    }
   },
   {
-   "no": "E5579/26",
+   "no": "E5718/26",
    "kind": "R",
    "kindName": "임시비행제한구역",
    "series": "E",
@@ -9107,9 +9005,9 @@
    "qmean": "Temporary restricted area (specify area) / Activated",
    "category": "temp",
    "start": "2026-12-16T00:00:00+00:00",
-   "end": "2026-12-16T08:00:00+00:00",
+   "end": "2026-12-17T08:00:00+00:00",
    "endEst": false,
-   "schedule": "",
+   "schedule": "0000-0800",
    "lower": 0,
    "upper": 15,
    "fromTxt": "SFC",
