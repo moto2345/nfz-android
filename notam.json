@@ -1,8 +1,8 @@
 {
- "fetchedAt": "2026-12-21T09:20:33+09:00",
- "fetchedAtUTC": "2026-12-21T00:20:33+00:00",
+ "fetchedAt": "2026-12-21T15:10:04+09:00",
+ "fetchedAtUTC": "2026-12-21T06:10:04+00:00",
  "source": "국토교통부 항공정보통합관리 xNOTAM (aim.koca.go.kr)",
- "totalFetched": 1202,
+ "totalFetched": 1209,
  "count": 110,
  "items": [
   {
@@ -3441,61 +3441,6 @@
       [
        127.5,
        37.366667
-      ]
-     ]
-    ]
-   }
-  },
-  {
-   "no": "E5987/26",
-   "kind": "R",
-   "kindName": "임시비행제한구역",
-   "series": "E",
-   "location": "RKRR",
-   "qcode": "QRTCA",
-   "qmean": "Temporary restricted area (specify area) / Activated",
-   "category": "temp",
-   "start": "2026-12-21T02:45:00+00:00",
-   "end": "2026-12-21T03:15:00+00:00",
-   "endEst": false,
-   "schedule": "",
-   "lower": 0,
-   "upper": 170,
-   "fromTxt": "SFC",
-   "toTxt": "FL170",
-   "text": "TEMPO RESTRICTED AREA ACT AS FLW\r\nAREA BOUNDED BY THE FOLLOWING\r\n331000N1243005E-331002N1254558E-321844N1254548E-320640N1254044E-\r\n320625N1243034E-331000N1243005E",
-   "center": [
-    32.671806,
-    125.120093
-   ],
-   "radiusM": null,
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       124.501389,
-       33.166667
-      ],
-      [
-       125.766111,
-       33.167222
-      ],
-      [
-       125.763333,
-       32.312222
-      ],
-      [
-       125.678889,
-       32.111111
-      ],
-      [
-       124.509444,
-       32.106944
-      ],
-      [
-       124.501389,
-       33.166667
       ]
      ]
     ]
@@ -15842,6 +15787,57 @@
       [
        128.4225,
        35.520165
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "no": "E5838/26",
+   "kind": "R",
+   "kindName": "임시비행제한구역",
+   "series": "E",
+   "location": "RKRR",
+   "qcode": "QRTCA",
+   "qmean": "Temporary restricted area (specify area) / Activated",
+   "category": "temp",
+   "start": "2027-01-04T04:00:00+00:00",
+   "end": "2027-01-07T09:00:00+00:00",
+   "endEst": false,
+   "schedule": "04 07 0400-0900",
+   "lower": 0,
+   "upper": 800,
+   "fromTxt": "SFC",
+   "toTxt": "FL800",
+   "text": "TEMPO RESTRICTED AREA ACT AS FLW\r\nAREA BOUNDED BY THE FOLLOWING\r\n383543N1282218E-383354N1285046E-383005N1285016E-383159N1282159E-38354\r\n3N1282218E",
+   "center": [
+    38.548681,
+    128.605486
+   ],
+   "radiusM": null,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       128.371667,
+       38.595278
+      ],
+      [
+       128.846111,
+       38.565
+      ],
+      [
+       128.837778,
+       38.501389
+      ],
+      [
+       128.366389,
+       38.533056
+      ],
+      [
+       128.371667,
+       38.595278
       ]
      ]
     ]
